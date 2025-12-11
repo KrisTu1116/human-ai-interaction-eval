@@ -113,13 +113,13 @@ def run_evaluation():
     print(f"Model A: {MODEL_A_NAME}")
     print(f"Model B: {MODEL_B_NAME}")
     
-    # Temporary: Run Part 3 prompts
-    with open("test_prompts_part3.json", "r") as f:
+    # Temporary: Run Part 2 prompts
+    with open("test_prompts_part2.json", "r") as f:
         indicators = json.load(f)
     
     results = []
-    # Save to a new file for Part 3
-    part3_results_file = "evaluation_results_part3.json"
+    # Save to a new file for Part 2
+    part2_results_file = "evaluation_results_part2.json"
     
     for ind in indicators:
         print(f"\nProcessing: {ind['indicator_code']}")
@@ -151,9 +151,9 @@ def run_evaluation():
                     "model_b": {"response": resp_b, "score_1": s1_b, "score_2": s2_b}
                 })
 
-    with open(part3_results_file, "w") as f:
+    with open(part2_results_file, "w") as f:
         json.dump(results, f, indent=2)
-    print(f"\nSaved to {part3_results_file}")
+    print(f"\nSaved to {part2_results_file}")
 
 if __name__ == "__main__":
     run_evaluation()

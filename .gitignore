@@ -1,8 +1,0 @@
-__pycache__/
-*.pyc
-*.txt
-.env
-venv/
-anaconda3/
-.DS_Store
-
